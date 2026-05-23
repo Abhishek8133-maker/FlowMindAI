@@ -1,0 +1,64 @@
+[project]
+# Whether to enable telemetry (default: true). No personal data is collected.
+enable_telemetry = false
+
+# List of environment variables to be provided by each user to use the app.
+user_env = []
+
+# Duration (in seconds) during which the session is saved when the connection is lost
+session_timeout = 3600
+
+# Enable third parties caching (e.g LangChain cache)
+cache = false
+
+# Authorized origins (commented out by default)
+# allow_origins = ["http://localhost:3000"]
+
+[UI]
+# Name of the app and chatbot.
+name = "LangGraph Workflow Orchestration"
+
+# Show the prompt playground.
+show_prompt_playground = true
+
+# Description of the app and chatbot. This is used for HTML tags.
+description = "Execute and monitor agent workflows built with LangGraph"
+
+# Large size content are by default collapsed for a cleaner ui
+default_collapse_content = true
+
+# The default value for the expand messages settings.
+default_expand_messages = false
+
+# Hide the chain of thought details from the user in the UI.
+hide_cot = false
+
+# Link to your github repo. This will add a github button in the UI's header.
+# github = "https://github.com/josephsenior/langgraph_workflow_agent"
+
+# Specify a CSS file that can be used to customize the user interface.
+# The CSS file can be served from the public directory or via an external link.
+# custom_css = "/public/test.css"
+
+# Specify a Javascript file that can be used to customize the user interface.
+# The Javascript file can be used to add custom behavior to the user interface.
+# custom_js = "/public/test.js"
+
+# Specify a custom build directory for the frontend.
+# This is useful for self-hosting or customizing the frontend.
+# custom_build = "./public/build"
+
+# Override default MUI light theme. (Check theme.ts)
+[UI.theme]
+# [UI.theme.light]
+# background = "#FAFAFA"
+# paper = "#FFFFFF"
+
+# Override default MUI dark theme. (Check theme.ts)
+# [UI.theme.dark]
+# background = "#0E1117"
+# paper = "#1E1E1E"
+
+[meta]
+generated_by = "1.0.0"
+
